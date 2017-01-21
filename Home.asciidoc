@@ -1,5 +1,5 @@
 == Heading
-Is great to see that asciidoc is supported in Github as well. For me, it is the future. I think it definitely worth investing in.
+It's great to see that asciidoc is supported in Github (really, it is). For me, it is the future. I think it definitely worth investing in.
 
 ** bullet points
 
