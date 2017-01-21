@@ -1,0 +1,13 @@
+== Heading
+Is great to see that asciidoc is supported in Github as well. For me, it is the future. I think it definitely worth investing in.
+
+** bullet points
+
+.. for the win
+
+[source,java]
+----
+# i just wrote a comment in python
+# and maybe one more
+System.out.println("This is java!")
+----
